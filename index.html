@@ -65,7 +65,6 @@
     .photo-wrap { position: relative; }
     .photo-wrap img { width:100%; display:block; border:1px solid var(--rule); filter:sepia(10%) contrast(1.04); transition:filter .4s; }
     .photo-wrap:hover img { filter:sepia(0%) contrast(1.07); }
-    .photo-wrap::after { content:''; position:absolute; inset:8px -8px -8px 8px; border:1.5px solid var(--accentlt); opacity:.4; z-index:-1; pointer-events:none; }
 
     .kicker { font-family:var(--mono); font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); margin-bottom:10px; }
     h1 { font-family:var(--display); font-size:2.8rem; font-weight:700; letter-spacing:-.03em; line-height:1.08; margin-bottom:20px; }
@@ -124,9 +123,10 @@
     .paper:nth-child(3){animation-delay:.24s} .paper:nth-child(4){animation-delay:.31s}
     .paper:nth-child(5){animation-delay:.38s} .paper:nth-child(6){animation-delay:.45s}
     .paper:nth-child(7){animation-delay:.52s} .paper:nth-child(8){animation-delay:.59s}
+    .paper:nth-child(9){animation-delay:.66s} .paper:nth-child(10){animation-delay:.73s}
     .thumb { overflow:hidden; background:var(--rule); border:2px solid var(--ink); }
-    .thumb img { width:100%; display:block; filter:saturate(.8); transition:transform .5s, filter .4s; }
-    .paper:hover .thumb img { transform:scale(1.04); filter:saturate(1.05); }
+    .thumb video { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; filter:saturate(.8); transition:transform .5s, filter .4s; }
+    .paper:hover .thumb video { transform:scale(1.04); filter:saturate(1.05); }
     .pnum { font-family:var(--mono); font-size:.66rem; letter-spacing:.1em; color:var(--ink3); margin-bottom:7px; }
     .ptitle { font-family:var(--display); font-size:1.02rem; font-weight:700; line-height:1.33; margin-bottom:7px; }
     .authors { font-size:.8rem; font-style:italic; color:var(--ink3); margin-bottom:3px; }
@@ -210,6 +210,7 @@
   <div class="nav-links">
     <a href="#research">Research</a>
     <a href="#publications">Publications</a>
+    <a href="#experience">Experience</a>
     <a href="#talks">Talks</a>
     <a href="#teaching">Teaching</a>
     <a href="#service">Service</a>
@@ -221,34 +222,37 @@
   <!-- HERO -->
   <header class="hero" id="top">
     <div class="photo-wrap">
-      <img src="./images/HR_profile.jpeg" alt="Hanwen Ren"
-           onmouseover="this.src='./images/bat.jpeg'"
-           onmouseout="this.src='./images/HR_profile.jpeg'">
+      <img src="./images/HR_profile.jpeg" alt="Hanwen Ren">
     </div>
     <div class="hero-info">
-      <div class="kicker">Ph.D. Candidate · Robotics &amp; AI</div>
+      <div class="kicker">Ph.D. · Robotics &amp; AI</div>
       <h1>Hanwen Ren</h1>
-      <p>I am a Ph.D. student in the <a href="https://www.cs.purdue.edu">Department of Computer Science</a> at <a href="https://www.purdue.edu">Purdue University</a>. Currently, I am working as a Research Assistant at Purdue <a href="https://corallab.net">Cognitive Robot Autonomy &amp; Learning (CoRAL) Lab</a> directed by Prof. <a href="https://qureshiahmed.github.io">Ahmed H. Qureshi</a>.</p>
+      <p>I received my Ph.D. from the <a href="https://www.cs.purdue.edu">Department of Computer Science</a> at <a href="https://www.purdue.edu">Purdue University</a> in December 2026, along with a <a href="https://www.cs.purdue.edu/graduate/curriculum/statistics_cs.html">Statistics-Computer Science Joint Master's degree</a>. During my Ph.D., I was a Research Assistant in the <a href="https://corallab.net">Cognitive Robot Autonomy &amp; Learning (CoRAL) Lab</a>, advised by Prof. <a href="https://qureshiahmed.github.io">Ahmed H. Qureshi</a>.</p>
       <p>Before coming to Purdue, I got my B.S. from the <a href="https://www.ji.sjtu.edu.cn">UM-SJTU Joint Institute</a> at <a href="https://en.sjtu.edu.cn">Shanghai Jiao Tong University</a> and Sc.M. from the <a href="https://engineering.brown.edu">Electrical Sciences &amp; Computer Engineering Department</a> at <a href="https://www.brown.edu">Brown University</a>.</p>
       <div class="email-line"><strong>ren221</strong> AT purdue DOT edu</div>
       <div class="news-bar">
         <div class="news-bar-label">Recent News</div>
         <div class="news-items">
-          <div class="news-item"><span class="news-date">May 2026</span><span class="news-dot"></span><span>Starting Research Internship at <strong>United Imaging Intelligence America</strong>.</span></div>
+          <div class="news-item"><span class="news-date">Dec 2026</span><span class="news-dot"></span><span>Graduated from <strong>Purdue University</strong> with a Ph.D. in Computer Science.</span></div>
+          <div class="news-item"><span class="news-date">Dec 2026</span><span class="news-dot"></span><span>Also received a <strong>Statistics-Computer Science Joint Master's degree</strong> from Purdue University.</span></div>
+          <div class="news-item"><span class="news-date">Oct 2026</span><span class="news-dot"></span><span>Successfully defended my <strong>Ph.D. thesis</strong>.</span></div>
+          <div class="news-item"><span class="news-date">Oct 2026</span><span class="news-dot"></span><span>Two papers accepted at <strong>IROS 2026</strong> (multi-arm motion planning) and <strong>Robotics and Autonomous Systems</strong> (robot-to-human handovers).</span></div>
+          <div class="news-item"><span class="news-date">Sep 2026</span><span class="news-dot"></span><span>Co-organized the <strong>IROS 2026</strong> Workshop: <em>Hybrid Architectures for Embodied Autonomy</em>.</span></div>
+          <div class="news-item"><span class="news-date">Jul 2026</span><span class="news-dot"></span><span>Elected Full Member of <strong>Sigma Xi</strong>, The Scientific Research Honor Society.</span></div>
+          <div class="news-item"><span class="news-date">May 2026</span><span class="news-dot"></span><span>Started Research Internship at <strong>United Imaging Intelligence America</strong>.</span></div>
           <div class="news-item"><span class="news-date">Spr 2026</span><span class="news-dot"></span><span>Invited talk at <strong>Johns Hopkins University</strong> — 601.495 Introduction to Robot Learning.</span></div>
           <div class="news-item"><span class="news-date">Spr 2026</span><span class="news-dot"></span><span>Invited talk at <strong>Purdue University</strong> — CS558 Robot Learning.</span></div>
-          <div class="news-item"><span class="news-date">2026</span><span class="news-dot"></span><span>Paper accepted at <strong>ICRA 2026</strong> — Multi-Agent Monte Carlo Tree Search.</span></div>
-          <div class="news-item"><span class="news-date">2025</span><span class="news-dot"></span><span>Two papers accepted at <strong>ICRA 2025</strong> and <strong>IROS 2025</strong>.</span></div>
+          <div class="news-item"><span class="news-date">Jan 2026</span><span class="news-dot"></span><span>Paper accepted at <strong>ICRA 2026</strong> — Multi-Agent Monte Carlo Tree Search.</span></div>
         </div>
       </div>
       <div class="hero-actions">
         <a class="btn-cv" href="./CV_HR.pdf" target="_blank"><ion-icon name="document-text-outline"></ion-icon> Download CV</a>
         <div class="socials">
-          <a href="https://google.com" target="_blank"><ion-icon size="large" name="school-outline"></ion-icon></a>
-          <a href="https://google.com" target="_blank"><ion-icon size="large" name="logo-linkedin"></ion-icon></a>
-          <a href="https://google.com" target="_blank"><ion-icon size="large" name="logo-github"></ion-icon></a>
-          <a href="https://google.com" target="_blank"><ion-icon size="large" name="logo-youtube"></ion-icon></a>
-          <a href="https://google.com" target="_blank"><ion-icon size="large" name="logo-instagram"></ion-icon></a>
+          <a href="https://scholar.google.com/citations?user=Vv8rth8AAAAJ&amp;hl=en" target="_blank" aria-label="Google Scholar"><ion-icon size="large" name="school-outline"></ion-icon></a>
+          <a href="https://www.linkedin.com/in/hanwen-ren-a44922100" target="_blank" aria-label="LinkedIn"><ion-icon size="large" name="logo-linkedin"></ion-icon></a>
+          <a href="https://github.com/xxxxhrxxxx" target="_blank" aria-label="GitHub"><ion-icon size="large" name="logo-github"></ion-icon></a>
+          <!-- TODO: add real URL, then uncomment: <a href="https://google.com" target="_blank"><ion-icon size="large" name="logo-youtube"></ion-icon></a> -->
+          <!-- TODO: add real URL, then uncomment: <a href="https://google.com" target="_blank"><ion-icon size="large" name="logo-instagram"></ion-icon></a> -->
         </div>
       </div>
     </div>
@@ -293,11 +297,11 @@
     <div class="papers">
 
       <div class="paper">
-        <div class="thumb"><img src="./images/CAM_MCTS_example.gif" alt="CAM-MCTS"></div>
+        <div class="thumb"><video src="./videos/CAM_MCTS.mp4" poster="./videos/CAM_MCTS.jpg" aria-label="CAM-MCTS demo" muted loop playsinline preload="none"></video></div>
         <div>
           <div class="pnum">01</div>
           <div class="ptitle">Multi-Agent Monte Carlo Tree Search for Makespan-Efficient Object Rearrangement in Cluttered Spaces</div>
-          <div class="authors"><strong>Hanwen Ren</strong>, Junyoung Kim, Aathman Tharmasanthiran and Ahmed H. Qureshi</div>
+          <div class="authors"><strong>Hanwen Ren*</strong>, Junyong Kim*, Aathman Tharmasanthiran, Ahmed H. Qureshi</div>
           <div class="pmeta"><span class="vtag icra">ICRA 2026</span></div>
           <button class="abstract-toggle" onclick="toggleAbstract(this)"><span class="arr">▶</span> Abstract</button>
           <div class="abstract">We introduce CAM-MCTS (Centralized Asynchronous Multi-Agent Monte Carlo Tree Search), a planning framework for collaborative object rearrangement in cluttered environments. CAM-MCTS enables multiple robots to coordinate manipulation actions while optimizing the overall task makespan. The method combines centralized planning with asynchronous execution so agents can begin new actions without waiting for global synchronization, reducing idle time and improving efficiency.</div>
@@ -306,11 +310,37 @@
       </div>
 
       <div class="paper">
-        <div class="thumb"><img src="./images/MAS_OR_MCTS_example.gif" alt="Integrated Active Sensing"></div>
+        <div class="thumb"><video src="./videos/LQ_Games.mp4" poster="./videos/LQ_Games.jpg" aria-label="Multi-Arm LQ Games demo" muted loop playsinline preload="none"></video></div>
         <div>
           <div class="pnum">02</div>
+          <div class="ptitle">Coordinated Motion Planning for Multi-Arm Systems via Iterative LQ Games</div>
+          <div class="authors">Junyoung Kim, <strong>Hanwen Ren</strong>, Lei Zhang, Ahmed H. Qureshi</div>
+          <div class="pmeta"><span class="vtag iros">IROS 2026</span></div>
+          <button class="abstract-toggle" onclick="toggleAbstract(this)"><span class="arr">▶</span> Abstract</button>
+          <div class="abstract">We present an iterative Linear Quadratic (LQ) game framework for multi-manipulator motion planning, where each arm is an independent agent optimizing its own objective while interacting with the others through shared states and collision constraints. Differentiable penalties for self-collision and inter-arm collision enable coordinated, collision-aware trajectories. Experiments show smooth, safe, and efficient motion in high-dimensional settings, outperforming traditional methods.</div>
+          <a class="plink" href="https://arxiv.org/abs/2608.27726">[paper] →</a>
+        </div>
+      </div>
+
+      <div class="paper">
+        <div class="thumb"><video src="./videos/Handover.mp4" poster="./videos/Handover.jpg" aria-label="Robot-to-Human Handovers demo" muted loop playsinline preload="none"></video></div>
+        <div>
+          <div class="pnum">03</div>
+          <div class="ptitle">Multimodal Human-Intent Modeling for Contextual Robot-to-Human Handovers of Arbitrary Objects</div>
+          <div class="authors">Lucas Chen, Guna Avula, <strong>Hanwen Ren</strong>, Zixing Wang, Ahmed H. Qureshi</div>
+          <div class="pmeta"><span class="vtag ieee">Robotics and Autonomous Systems 2026</span></div>
+          <button class="abstract-toggle" onclick="toggleAbstract(this)"><span class="arr">▶</span> Abstract</button>
+          <div class="abstract">We present a unified approach to robot-to-human handovers that selects distant target objects from verbal and non-verbal human commands, then contextualizes implicit and explicit human preferences to generate robot grasps and compliant handover motions. Real-world experiments and user studies with arbitrary daily-life objects demonstrate the effectiveness of the pipeline.</div>
+          <a class="plink" href="https://arxiv.org/abs/2508.02982">[paper] →</a>
+        </div>
+      </div>
+
+      <div class="paper">
+        <div class="thumb"><video src="./videos/MAS_OR_MCTS.mp4" poster="./videos/MAS_OR_MCTS.jpg" aria-label="Integrated Active Sensing demo" muted loop playsinline preload="none"></video></div>
+        <div>
+          <div class="pnum">04</div>
           <div class="ptitle">Integrating Active Sensing and Rearrangement Planning for Efficient Object Retrieval from Unknown, Confined, Cluttered Environments</div>
-          <div class="authors">Junyoung Kim*, <strong>Hanwen Ren*</strong>, Ahmed H. Qureshi</div>
+          <div class="authors">Junyong Kim*, <strong>Hanwen Ren*</strong>, Ahmed H. Qureshi</div>
           <div class="pmeta"><span class="vtag icra">ICRA 2025</span></div>
           <button class="abstract-toggle" onclick="toggleAbstract(this)"><span class="arr">▶</span> Abstract</button>
           <div class="abstract">We introduce an integrated framework that smartly combines multi-stage active sensing and MCTS-based retrieval planning for object retrieval in unknown, cluttered, confined environments. Our OR-MCTS planner relocates task-blocking objects while guiding sensing toward critical unseen regions. Experiments in simulation and real robots show improved success rate and efficiency over SOTA methods.</div>
@@ -319,35 +349,35 @@
       </div>
 
       <div class="paper">
-        <div class="thumb"><img src="./images/POM_NeFT_example.gif" alt="POM NeTF"></div>
+        <div class="thumb"><video src="./videos/POM_NeTF.mp4" poster="./videos/POM_NeTF.jpg" aria-label="POM NeTF demo" muted loop playsinline preload="none"></video></div>
         <div>
-          <div class="pnum">03</div>
-          <div class="ptitle">Physics-informed Neural Time Fields for Prehensile Object Manipulation</div>
+          <div class="pnum">05</div>
+          <div class="ptitle">SE(3)-NTFields: Physics-informed Neural Time Fields for Prehensile Object Manipulation</div>
           <div class="authors"><strong>Hanwen Ren</strong>, Ruiqi Ni, Ahmed H. Qureshi</div>
           <div class="pmeta"><span class="vtag iros">IROS 2025</span></div>
           <button class="abstract-toggle" onclick="toggleAbstract(this)"><span class="arr">▶</span> Abstract</button>
           <div class="abstract">POM-NeTF is a physics-informed neural framework that enables robots to generate efficient object manipulation trajectories without expert demonstrations or trial-and-error learning. By directly solving the Eikonal equation through neural time fields, POM-NeTF learns manipulation skills that generalize across diverse objects and cluttered environments, supporting multimodal manipulation with adaptive regrasping.</div>
-          <a class="plink" href="https://arxiv.org/abs/2305.17175">[paper] →</a>
+          <a class="plink" href="https://arxiv.org/abs/2508.02976">[paper] →</a>
         </div>
       </div>
 
       <div class="paper">
-        <div class="thumb"><img src="./images/NL_Active_Sensing_example.gif" alt="Language Guided Active Sensing"></div>
+        <div class="thumb"><video src="./videos/NL_Active_Sensing.mp4" poster="./videos/NL_Active_Sensing.jpg" aria-label="Language Guided Active Sensing demo" muted loop playsinline preload="none"></video></div>
         <div>
-          <div class="pnum">04</div>
+          <div class="pnum">06</div>
           <div class="ptitle">Language-guided Active Sensing of Confined, Cluttered Environments via Object Rearrangement Planning</div>
-          <div class="authors">Weihan Cheng, <strong>Hanwen Ren</strong>, Ahmed H. Qureshi</div>
+          <div class="authors">Weihan Chen, <strong>Hanwen Ren</strong>, Ahmed H. Qureshi</div>
           <div class="pmeta"><span class="vtag icra">ICRA 2024</span></div>
           <button class="abstract-toggle" onclick="toggleAbstract(this)"><span class="arr">▶</span> Abstract</button>
           <div class="abstract">We propose the first language-guided active sensing framework for confined, cluttered environments, enabling robots to perceive user-specified regions of interest through intelligent object manipulation. Our approach grounds natural language instructions in the environment, plans informative viewpoints, and iteratively rearranges view-blocking objects to achieve dense perception of otherwise occluded areas.</div>
-          <a class="plink" href="https://arxiv.org/abs/2305.17175">[paper] →</a>
+          <a class="plink" href="https://arxiv.org/abs/2402.02308">[paper] →</a>
         </div>
       </div>
 
       <div class="paper">
-        <div class="thumb"><img src="./images/MS_MCTS_example.gif" alt="MS-MCTS IROS 2024"></div>
+        <div class="thumb"><video src="./videos/MS_MCTS.mp4" poster="./videos/MS_MCTS.jpg" aria-label="MS-MCTS IROS 2024 demo" muted loop playsinline preload="none"></video></div>
         <div>
-          <div class="pnum">05</div>
+          <div class="pnum">07</div>
           <div class="ptitle">Multi-Stage Monte Carlo Tree Search for Non-Monotone Object Rearrangement Planning in Narrow Confined Environments</div>
           <div class="authors"><strong>Hanwen Ren</strong>, Ahmed H. Qureshi</div>
           <div class="pmeta"><span class="vtag iros">IROS 2024</span></div>
@@ -358,9 +388,9 @@
       </div>
 
       <div class="paper">
-        <div class="thumb"><img src="./images/Neural_Grasping_Exp1.gif" alt="Neural Rearrangement ICRA 2024"></div>
+        <div class="thumb"><video src="./videos/Neural_Grasping.mp4" poster="./videos/Neural_Grasping.jpg" aria-label="Neural Rearrangement ICRA 2024 demo" muted loop playsinline preload="none"></video></div>
         <div>
-          <div class="pnum">06</div>
+          <div class="pnum">08</div>
           <div class="ptitle">Neural Rearrangement Planning for Object Retrieval from Confined Spaces Perceivable by Robot's In-hand RGB-D Sensor</div>
           <div class="authors"><strong>Hanwen Ren</strong>, Ahmed H. Qureshi</div>
           <div class="pmeta"><span class="vtag icra">ICRA 2024</span></div>
@@ -371,9 +401,9 @@
       </div>
 
       <div class="paper">
-        <div class="thumb"><img src="./images/Active_Sensing_example.gif" alt="Active Neural Sensing T-RO"></div>
+        <div class="thumb"><video src="./videos/Active_Sensing.mp4" poster="./videos/Active_Sensing.jpg" aria-label="Active Neural Sensing T-RO demo" muted loop playsinline preload="none"></video></div>
         <div>
-          <div class="pnum">07</div>
+          <div class="pnum">09</div>
           <div class="ptitle">Robot Active Neural Sensing and Planning in Unknown Cluttered Environments</div>
           <div class="authors"><strong>Hanwen Ren</strong>, Ahmed H. Qureshi</div>
           <div class="pmeta"><span class="vtag tro">IEEE T-RO 2023</span></div>
@@ -384,9 +414,9 @@
       </div>
 
       <div class="paper">
-        <div class="thumb"><img src="./images/Cograsp.gif" alt="CoGrasp ICRA 2023"></div>
+        <div class="thumb"><video src="./videos/Cograsp.mp4" poster="./videos/Cograsp.jpg" aria-label="CoGrasp ICRA 2023 demo" muted loop playsinline preload="none"></video></div>
         <div>
-          <div class="pnum">08</div>
+          <div class="pnum">10</div>
           <div class="ptitle">Cograsp: 6-DOF Grasp Generation for Human-Robot Collaboration</div>
           <div class="authors">Abhinav K. Keshari, <strong>Hanwen Ren</strong>, Ahmed H. Qureshi</div>
           <div class="pmeta"><span class="vtag icra">ICRA 2023</span></div>
@@ -399,10 +429,20 @@
     </div>
   </div>
 
+  <!-- EXPERIENCE -->
+  <div class="section" id="experience">
+    <div class="sec-header"><span class="sec-num">03</span><span class="sec-label">Experience</span><span class="sec-title">Research &amp; Industry</span></div>
+    <div class="talks" style="max-width:720px;margin:0 auto">
+      <div class="talk"><div class="talk-date">2026</div><div class="talk-body"><strong>United Imaging Intelligence America</strong> — Research Intern (May – Aug 2026)<br>Self-supervised motion representation learning for embodied AI; vision-based policies for non-monotone rearrangement with disturbance recovery; hierarchical generative rearrangement planning for long-horizon manipulation.</div></div>
+      <div class="talk"><div class="talk-date">2023 –</div><div class="talk-body"><strong>Purdue University</strong> — Research Assistant, advised by Prof. Ahmed H. Qureshi<br>Active visual perception and manipulation in cluttered, confined environments; search-based, learning-based, and multi-arm / multi-agent rearrangement planning; integrated physical robot system for object retrieval, with live demonstrations for visiting groups.</div></div>
+      <div class="talk"><div class="talk-date">2017 – 21</div><div class="talk-body"><strong>BioTree Systems Inc.</strong> — Imaging Scientist (Aug 2017 – Mar 2021)<br>GPU-accelerated 3D CT segmentation and reconstruction (CUDA, OpenCL, HIP); medical image analysis pipelines for disease prediction.</div></div>
+    </div>
+  </div>
+
   <!-- TALKS + TEACHING side by side -->
   <div class="section two-col" id="talks">
     <div>
-      <div class="sec-header"><span class="sec-num">03</span><span class="sec-label">Talks</span><span class="sec-title">Invited Lectures</span></div>
+      <div class="sec-header"><span class="sec-num">04</span><span class="sec-label">Talks</span><span class="sec-title">Invited Lectures</span></div>
       <div class="talks">
         <div class="talk"><div class="talk-date">Spr 2026</div><div class="talk-body"><strong>Johns Hopkins University</strong> — 601.495(E) Introduction to Robot Learning</div></div>
         <div class="talk"><div class="talk-date">Spr 2026</div><div class="talk-body"><strong>Purdue University</strong> — CS558 Robot Learning</div></div>
@@ -410,14 +450,14 @@
       </div>
     </div>
     <div id="teaching">
-      <div class="sec-header"><span class="sec-num">04</span><span class="sec-label">Teaching</span><span class="sec-title">Courses &amp; Awards</span></div>
+      <div class="sec-header"><span class="sec-num">05</span><span class="sec-label">Teaching</span><span class="sec-title">Courses &amp; Awards</span></div>
       <div class="awards-row">
+        <div class="award-chip"><ion-icon name="medal-outline"></ion-icon> Sigma Xi — Elected Full Member, 2026</div>
         <div class="award-chip"><ion-icon name="trophy-outline"></ion-icon> Raymond Boyce Graduate Teaching Award, 2024</div>
-        <div class="award-chip"><ion-icon name="ribbon-outline"></ion-icon> CS Department Graduate Teaching Award, Fall 2023</div>
+        <div class="award-chip"><ion-icon name="ribbon-outline"></ion-icon> CS Department Graduate Teaching Award, 2023</div>
       </div>
       <div class="teaching-rows">
-        <div class="teaching-row"><div class="teaching-title"><strong>CS 558</strong> — Robot Learning (Spr 2023, Spr 2026)</div><div class="teaching-role">Head TA</div></div>
-        <div class="teaching-row"><div class="teaching-title"><strong>CS 458</strong> — Introduction to Robotics (Fall 2022)</div><div class="teaching-role">Head TA</div></div>
+        <div class="teaching-row"><div class="teaching-title"><strong>CS 458 / CS 558</strong> — Robot Learning (Fall 2022, Spr 2023, Spr 2026)</div><div class="teaching-role">Head TA</div></div>
         <div class="teaching-row"><div class="teaching-title"><strong>CS 182</strong> — Intro to Computer Science (Fall 2021, Spr/Sum 2022, Fall 2025)</div><div class="teaching-role">Head TA</div></div>
       </div>
     </div>
@@ -425,13 +465,19 @@
 
   <!-- SERVICE -->
   <div class="section" id="service">
-    <div class="sec-header"><span class="sec-num">05</span><span class="sec-label">Service</span><span class="sec-title">Academic Reviewing</span></div>
+    <div class="sec-header"><span class="sec-num">06</span><span class="sec-label">Service</span><span class="sec-title">Organizing &amp; Reviewing</span></div>
     <div class="service-rows" style="max-width:720px;margin:0 auto">
+      <div class="service-row"><div class="service-name"><strong>Workshop Co-Organizer</strong> — IROS 2026 Workshop: <em>Hybrid Architectures for Embodied Autonomy</em> (sponsored by IEEE RAS TC on Robot Control)</div><div class="service-years">2026</div></div>
+      <div class="service-row"><div class="service-name">Robotics: Science and Systems (RSS)</div><div class="service-years">2027</div></div>
       <div class="service-row"><div class="service-name">IEEE Transactions on Robotics (T-RO)</div><div class="service-years">2025, 2026</div></div>
-      <div class="service-row"><div class="service-name">IEEE International Conference on Robotics and Automation (ICRA)</div><div class="service-years">2024, 2025, 2026</div></div>
-      <div class="service-row"><div class="service-name">IEEE Robotics &amp; Automation Letters (RA-L)</div><div class="service-years">2025</div></div>
+      <div class="service-row"><div class="service-name">IEEE International Conference on Robotics and Automation (ICRA)</div><div class="service-years">2024, 2025, 2026, 2027</div></div>
+      <div class="service-row"><div class="service-name">IEEE Robotics &amp; Automation Letters (RA-L)</div><div class="service-years">2025, 2026</div></div>
       <div class="service-row"><div class="service-name">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</div><div class="service-years">2024, 2025, 2026</div></div>
+      <div class="service-row"><div class="service-name">IEEE-RAS International Conference on Humanoid Robots (Humanoids)</div><div class="service-years">2026</div></div>
       <div class="service-row"><div class="service-name">Conference on Robot Learning (CoRL)</div><div class="service-years">2023, 2024</div></div>
+      <div class="service-row"><div class="service-name">The Journal of Supercomputing</div><div class="service-years">2026</div></div>
+      <div class="service-row"><div class="service-name">Journal of King Saud University – Computer and Information Sciences</div><div class="service-years">2026</div></div>
+      <div class="service-row"><div class="service-name">Journal of Climbing and Walking Robots</div><div class="service-years">2026</div></div>
     </div>
   </div>
 
@@ -448,6 +494,20 @@
     btn.classList.toggle('open');
     const abs = btn.nextElementSibling;
     abs.classList.toggle('visible');
+  }
+
+  // demo videos: load and play only while on screen
+  const demos = document.querySelectorAll('.thumb video');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+    demos.forEach(v => { v.controls = true; });
+  } else {
+    const demoObserver = new IntersectionObserver(entries => {
+      entries.forEach(({ target, isIntersecting }) => {
+        if (isIntersecting) target.play().catch(e => { if (e.name === 'NotAllowedError') target.controls = true; });
+        else target.pause();
+      });
+    }, { rootMargin: '150px' });
+    demos.forEach(v => demoObserver.observe(v));
   }
 
   // back-to-top visibility
